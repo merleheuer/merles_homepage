@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <title>Notizen</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-image: url("notitzen.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        color: #79CDCD;
+        font-weight: bold;
+        font-family: sans-serif;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      textarea {
+        width: 100%;
+        height: 80vh;
+        background-color: rgba(255, 255, 255, 0.3);
+        border: 1px solid #000;
+        color: #000;
+        font-size: 16px;
+        padding: 12px;
+        box-sizing: border-box;
+        resize: vertical;
+      }
+
+      button {
+        margin-top: 10px;
+        padding: 8px 14px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <p><a href="Javastartseite.html">Home</a></p>
+    </nav>
+
+    <h1>Notizen</h1>
+
+    <textarea id="notizFeld" placeholder="Deine Notiz..."></textarea>
+    <br>
+    <button onclick="notizLoeschen()">Notiz löschen</button>
+
+    <script>
+      const notizFeld = document.getElementById("notizFeld");
+
+      // Gespeicherte Notiz beim Laden wiederherstellen
+      const gespeicherteNotiz = localStorage.getItem("meine-notiz");
+      if (gespeicherteNotiz) {
+        notizFeld.value = gespeicherteNotiz;
+      }
+
+      // Jede Änderung sofort im Browser speichern
+      notizFeld.addEventListener("input", function() {
+        localStorage.setItem("meine-notiz", notizFeld.value);
+      });
+
+      // Funktion für den Löschen-Button
+      function notizLoeschen() {
+        localStorage.removeItem("meine-notiz");
+        notizFeld.value = "";
+      }
+    </script>
+  </body>
+</html>
+

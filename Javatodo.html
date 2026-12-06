@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <title>To-Do</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-image: url("to do.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        color: #008080;
+        font-weight: bold;
+        font-family: sans-serif;
+        padding: 20px;
+      }
+
+      .nebeneinander {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .spalte {
+        flex: 1;
+        min-width: 260px;
+        padding: 15px;
+        border: 1px solid #ccc;
+        background-color: rgba(255, 255, 255, 0.85);
+        border-radius: 8px;
+      }
+
+      ol {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      input[type="text"] {
+        width: 75%;
+        margin-right: 6px;
+      }
+
+      button {
+        margin-top: 15px;
+        padding: 8px 14px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <p><a href="Javastartseite.html">Home</a></p>
+    </nav>
+
+    <h1>Deine To-Dos</h1>
+
+    <div class="nebeneinander">
+      <div class="spalte">
+        <h2>To-Dos für heute</h2>
+        <ol>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+        </ol>
+      </div>
+
+      <div class="spalte">
+        <h2>To-Dos für diese Woche</h2>
+        <ol>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+        </ol>
+      </div>
+
+      <div class="spalte">
+        <h2>To-Dos für diesen Monat</h2>
+        <ol>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+          <li><input type="text"><input type="checkbox"></li>
+        </ol>
+      </div>
+    </div>
+
+    <button onclick="erledigteLoeschen()">Erledigte To-Dos leeren</button>
+
+    <script>
+      // Alle Textfelder speichern und laden
+      const todoTexte = document.querySelectorAll('.spalte input[type="text"]');
+      todoTexte.forEach(function(feld, index) {
+        const key = "todo-text-" + index;
+        const gespeichert = localStorage.getItem(key);
+        if (gespeichert) {
+          feld.value = gespeichert;
+        }
+        feld.addEventListener("input", function() {
+          localStorage.setItem(key, feld.value);
+        });
+      });
+
+      // Alle Checkboxen speichern und laden
+      const todoBoxen = document.querySelectorAll('.spalte input[type="checkbox"]');
+      todoBoxen.forEach(function(box, index) {
+        const key = "todo-check-" + index;
+        const gespeichert = localStorage.getItem(key);
+        if (gespeichert === "true") {
+          box.checked = true;
+        }
+        box.addEventListener("change", function() {
+          localStorage.setItem(key, box.checked);
+        });
+      });
+
+      // Entfernt Text und Häkchen bei allen abgehakten Zeilen
+      function erledigteLoeschen() {
+        todoBoxen.forEach(function(box, index) {
+          if (box.checked) {
+            box.checked = false;
+            todoTexte[index].value = "";
+            localStorage.removeItem("todo-check-" + index);
+            localStorage.removeItem("todo-text-" + index);
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
+

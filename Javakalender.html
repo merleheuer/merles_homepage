@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <title>Kalender</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-image: url("Kalender.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        color: #fc0fc0;
+        font-weight: bold;
+        font-family: sans-serif;
+        padding: 20px;
+      }
+
+      table {
+        border-collapse: collapse;
+        margin-bottom: 30px;
+        background-color: rgba(255, 255, 255, 0.85);
+      }
+
+      th, td {
+        border: 1px solid #fc0fc0;
+        padding: 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      input[type="text"] {
+        width: 110px;
+        margin-top: 4px;
+        display: block;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <p><a href="Javastartseite.html">Home</a></p>
+    </nav>
+
+    <h1>Januar</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="jan-1"></td>
+        <td>2<input type="text" data-day="jan-2"></td>
+        <td>3<input type="text" data-day="jan-3"></td>
+        <td>4<input type="text" data-day="jan-4"></td>
+        <td>5<input type="text" data-day="jan-5"></td>
+        <td>6<input type="text" data-day="jan-6"></td>
+        <td>7<input type="text" data-day="jan-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="jan-8"></td>
+        <td>9<input type="text" data-day="jan-9"></td>
+        <td>10<input type="text" data-day="jan-10"></td>
+        <td>11<input type="text" data-day="jan-11"></td>
+        <td>12<input type="text" data-day="jan-12"></td>
+        <td>13<input type="text" data-day="jan-13"></td>
+        <td>14<input type="text" data-day="jan-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="jan-15"></td>
+        <td>16<input type="text" data-day="jan-16"></td>
+        <td>17<input type="text" data-day="jan-17"></td>
+        <td>18<input type="text" data-day="jan-18"></td>
+        <td>19<input type="text" data-day="jan-19"></td>
+        <td>20<input type="text" data-day="jan-20"></td>
+        <td>21<input type="text" data-day="jan-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="jan-22"></td>
+        <td>23<input type="text" data-day="jan-23"></td>
+        <td>24<input type="text" data-day="jan-24"></td>
+        <td>25<input type="text" data-day="jan-25"></td>
+        <td>26<input type="text" data-day="jan-26"></td>
+        <td>27<input type="text" data-day="jan-27"></td>
+        <td>28<input type="text" data-day="jan-28"></td>
+      </tr>
+      <tr>
+        <td>29<input type="text" data-day="jan-29"></td>
+        <td>30<input type="text" data-day="jan-30"></td>
+        <td>31<input type="text" data-day="jan-31"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h1>Februar</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="feb-1"></td>
+        <td>2<input type="text" data-day="feb-2"></td>
+        <td>3<input type="text" data-day="feb-3"></td>
+        <td>4<input type="text" data-day="feb-4"></td>
+        <td>5<input type="text" data-day="feb-5"></td>
+        <td>6<input type="text" data-day="feb-6"></td>
+        <td>7<input type="text" data-day="feb-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="feb-8"></td>
+        <td>9<input type="text" data-day="feb-9"></td>
+        <td>10<input type="text" data-day="feb-10"></td>
+        <td>11<input type="text" data-day="feb-11"></td>
+        <td>12<input type="text" data-day="feb-12"></td>
+        <td>13<input type="text" data-day="feb-13"></td>
+        <td>14<input type="text" data-day="feb-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="feb-15"></td>
+        <td>16<input type="text" data-day="feb-16"></td>
+        <td>17<input type="text" data-day="feb-17"></td>
+        <td>18<input type="text" data-day="feb-18"></td>
+        <td>19<input type="text" data-day="feb-19"></td>
+        <td>20<input type="text" data-day="feb-20"></td>
+        <td>21<input type="text" data-day="feb-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="feb-22"></td>
+        <td>23<input type="text" data-day="feb-23"></td>
+        <td>24<input type="text" data-day="feb-24"></td>
+        <td>25<input type="text" data-day="feb-25"></td>
+        <td>26<input type="text" data-day="feb-26"></td>
+        <td>27<input type="text" data-day="feb-27"></td>
+        <td>28<input type="text" data-day="feb-28"></td>
+      </tr>
+<tr><td>29<input type="text" data-day="feb-26"></td>
+        <td>30<input type="text" data-day="feb-27"></td>
+        <td>31<input type="text" data-day="feb-28"></td></tr>
+    </table>
+
+h1>März</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="jan-1"></td>
+        <td>2<input type="text" data-day="jan-2"></td>
+        <td>3<input type="text" data-day="jan-3"></td>
+        <td>4<input type="text" data-day="jan-4"></td>
+        <td>5<input type="text" data-day="jan-5"></td>
+        <td>6<input type="text" data-day="jan-6"></td>
+        <td>7<input type="text" data-day="jan-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="jan-8"></td>
+        <td>9<input type="text" data-day="jan-9"></td>
+        <td>10<input type="text" data-day="jan-10"></td>
+        <td>11<input type="text" data-day="jan-11"></td>
+        <td>12<input type="text" data-day="jan-12"></td>
+        <td>13<input type="text" data-day="jan-13"></td>
+        <td>14<input type="text" data-day="jan-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="jan-15"></td>
+        <td>16<input type="text" data-day="jan-16"></td>
+        <td>17<input type="text" data-day="jan-17"></td>
+        <td>18<input type="text" data-day="jan-18"></td>
+        <td>19<input type="text" data-day="jan-19"></td>
+        <td>20<input type="text" data-day="jan-20"></td>
+        <td>21<input type="text" data-day="jan-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="jan-22"></td>
+        <td>23<input type="text" data-day="jan-23"></td>
+        <td>24<input type="text" data-day="jan-24"></td>
+        <td>25<input type="text" data-day="jan-25"></td>
+        <td>26<input type="text" data-day="jan-26"></td>
+        <td>27<input type="text" data-day="jan-27"></td>
+        <td>28<input type="text" data-day="jan-28"></td>
+      </tr>
+      <tr>
+        <td>29<input type="text" data-day="jan-29"></td>
+        <td>30<input type="text" data-day="jan-30"></td>
+        <td>31<input type="text" data-day="jan-31"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h1>April</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="feb-1"></td>
+        <td>2<input type="text" data-day="feb-2"></td>
+        <td>3<input type="text" data-day="feb-3"></td>
+        <td>4<input type="text" data-day="feb-4"></td>
+        <td>5<input type="text" data-day="feb-5"></td>
+        <td>6<input type="text" data-day="feb-6"></td>
+        <td>7<input type="text" data-day="feb-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="feb-8"></td>
+        <td>9<input type="text" data-day="feb-9"></td>
+        <td>10<input type="text" data-day="feb-10"></td>
+        <td>11<input type="text" data-day="feb-11"></td>
+        <td>12<input type="text" data-day="feb-12"></td>
+        <td>13<input type="text" data-day="feb-13"></td>
+        <td>14<input type="text" data-day="feb-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="feb-15"></td>
+        <td>16<input type="text" data-day="feb-16"></td>
+        <td>17<input type="text" data-day="feb-17"></td>
+        <td>18<input type="text" data-day="feb-18"></td>
+        <td>19<input type="text" data-day="feb-19"></td>
+        <td>20<input type="text" data-day="feb-20"></td>
+        <td>21<input type="text" data-day="feb-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="feb-22"></td>
+        <td>23<input type="text" data-day="feb-23"></td>
+        <td>24<input type="text" data-day="feb-24"></td>
+        <td>25<input type="text" data-day="feb-25"></td>
+        <td>26<input type="text" data-day="feb-26"></td>
+        <td>27<input type="text" data-day="feb-27"></td>
+        <td>28<input type="text" data-day="feb-28"></td>
+      </tr>
+<tr><td>29<input type="text" data-day="feb-26"></td>
+        <td>30<input type="text" data-day="feb-27"></td>
+        <td>31<input type="text" data-day="feb-28"></td></tr>
+    </table>
+
+
+<h1>Mai</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="jan-1"></td>
+        <td>2<input type="text" data-day="jan-2"></td>
+        <td>3<input type="text" data-day="jan-3"></td>
+        <td>4<input type="text" data-day="jan-4"></td>
+        <td>5<input type="text" data-day="jan-5"></td>
+        <td>6<input type="text" data-day="jan-6"></td>
+        <td>7<input type="text" data-day="jan-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="jan-8"></td>
+        <td>9<input type="text" data-day="jan-9"></td>
+        <td>10<input type="text" data-day="jan-10"></td>
+        <td>11<input type="text" data-day="jan-11"></td>
+        <td>12<input type="text" data-day="jan-12"></td>
+        <td>13<input type="text" data-day="jan-13"></td>
+        <td>14<input type="text" data-day="jan-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="jan-15"></td>
+        <td>16<input type="text" data-day="jan-16"></td>
+        <td>17<input type="text" data-day="jan-17"></td>
+        <td>18<input type="text" data-day="jan-18"></td>
+        <td>19<input type="text" data-day="jan-19"></td>
+        <td>20<input type="text" data-day="jan-20"></td>
+        <td>21<input type="text" data-day="jan-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="jan-22"></td>
+        <td>23<input type="text" data-day="jan-23"></td>
+        <td>24<input type="text" data-day="jan-24"></td>
+        <td>25<input type="text" data-day="jan-25"></td>
+        <td>26<input type="text" data-day="jan-26"></td>
+        <td>27<input type="text" data-day="jan-27"></td>
+        <td>28<input type="text" data-day="jan-28"></td>
+      </tr>
+      <tr>
+        <td>29<input type="text" data-day="jan-29"></td>
+        <td>30<input type="text" data-day="jan-30"></td>
+        <td>31<input type="text" data-day="jan-31"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h1>Juni</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="feb-1"></td>
+        <td>2<input type="text" data-day="feb-2"></td>
+        <td>3<input type="text" data-day="feb-3"></td>
+        <td>4<input type="text" data-day="feb-4"></td>
+        <td>5<input type="text" data-day="feb-5"></td>
+        <td>6<input type="text" data-day="feb-6"></td>
+        <td>7<input type="text" data-day="feb-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="feb-8"></td>
+        <td>9<input type="text" data-day="feb-9"></td>
+        <td>10<input type="text" data-day="feb-10"></td>
+        <td>11<input type="text" data-day="feb-11"></td>
+        <td>12<input type="text" data-day="feb-12"></td>
+        <td>13<input type="text" data-day="feb-13"></td>
+        <td>14<input type="text" data-day="feb-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="feb-15"></td>
+        <td>16<input type="text" data-day="feb-16"></td>
+        <td>17<input type="text" data-day="feb-17"></td>
+        <td>18<input type="text" data-day="feb-18"></td>
+        <td>19<input type="text" data-day="feb-19"></td>
+        <td>20<input type="text" data-day="feb-20"></td>
+        <td>21<input type="text" data-day="feb-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="feb-22"></td>
+        <td>23<input type="text" data-day="feb-23"></td>
+        <td>24<input type="text" data-day="feb-24"></td>
+        <td>25<input type="text" data-day="feb-25"></td>
+        <td>26<input type="text" data-day="feb-26"></td>
+        <td>27<input type="text" data-day="feb-27"></td>
+        <td>28<input type="text" data-day="feb-28"></td>
+      </tr><tr><td>29<input type="text" data-day="feb-26"></td>
+        <td>30<input type="text" data-day="feb-27"></td>
+        <td>31<input type="text" data-day="feb-28"></td></tr>
+    </table>
+
+h1>Juli</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="jan-1"></td>
+        <td>2<input type="text" data-day="jan-2"></td>
+        <td>3<input type="text" data-day="jan-3"></td>
+        <td>4<input type="text" data-day="jan-4"></td>
+        <td>5<input type="text" data-day="jan-5"></td>
+        <td>6<input type="text" data-day="jan-6"></td>
+        <td>7<input type="text" data-day="jan-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="jan-8"></td>
+        <td>9<input type="text" data-day="jan-9"></td>
+        <td>10<input type="text" data-day="jan-10"></td>
+        <td>11<input type="text" data-day="jan-11"></td>
+        <td>12<input type="text" data-day="jan-12"></td>
+        <td>13<input type="text" data-day="jan-13"></td>
+        <td>14<input type="text" data-day="jan-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="jan-15"></td>
+        <td>16<input type="text" data-day="jan-16"></td>
+        <td>17<input type="text" data-day="jan-17"></td>
+        <td>18<input type="text" data-day="jan-18"></td>
+        <td>19<input type="text" data-day="jan-19"></td>
+        <td>20<input type="text" data-day="jan-20"></td>
+        <td>21<input type="text" data-day="jan-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="jan-22"></td>
+        <td>23<input type="text" data-day="jan-23"></td>
+        <td>24<input type="text" data-day="jan-24"></td>
+        <td>25<input type="text" data-day="jan-25"></td>
+        <td>26<input type="text" data-day="jan-26"></td>
+        <td>27<input type="text" data-day="jan-27"></td>
+        <td>28<input type="text" data-day="jan-28"></td>
+      </tr>
+      <tr>
+        <td>29<input type="text" data-day="jan-29"></td>
+        <td>30<input type="text" data-day="jan-30"></td>
+        <td>31<input type="text" data-day="jan-31"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h1>August</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="feb-1"></td>
+        <td>2<input type="text" data-day="feb-2"></td>
+        <td>3<input type="text" data-day="feb-3"></td>
+        <td>4<input type="text" data-day="feb-4"></td>
+        <td>5<input type="text" data-day="feb-5"></td>
+        <td>6<input type="text" data-day="feb-6"></td>
+        <td>7<input type="text" data-day="feb-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="feb-8"></td>
+        <td>9<input type="text" data-day="feb-9"></td>
+        <td>10<input type="text" data-day="feb-10"></td>
+        <td>11<input type="text" data-day="feb-11"></td>
+        <td>12<input type="text" data-day="feb-12"></td>
+        <td>13<input type="text" data-day="feb-13"></td>
+        <td>14<input type="text" data-day="feb-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="feb-15"></td>
+        <td>16<input type="text" data-day="feb-16"></td>
+        <td>17<input type="text" data-day="feb-17"></td>
+        <td>18<input type="text" data-day="feb-18"></td>
+        <td>19<input type="text" data-day="feb-19"></td>
+        <td>20<input type="text" data-day="feb-20"></td>
+        <td>21<input type="text" data-day="feb-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="feb-22"></td>
+        <td>23<input type="text" data-day="feb-23"></td>
+        <td>24<input type="text" data-day="feb-24"></td>
+        <td>25<input type="text" data-day="feb-25"></td>
+        <td>26<input type="text" data-day="feb-26"></td>
+        <td>27<input type="text" data-day="feb-27"></td>
+        <td>28<input type="text" data-day="feb-28"></td>
+      </tr>
+<tr><td>29<input type="text" data-day="feb-26"></td>
+        <td>30<input type="text" data-day="feb-27"></td>
+        <td>31<input type="text" data-day="feb-28"></td></tr>
+    </table>
+
+<h1>September</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="jan-1"></td>
+        <td>2<input type="text" data-day="jan-2"></td>
+        <td>3<input type="text" data-day="jan-3"></td>
+        <td>4<input type="text" data-day="jan-4"></td>
+        <td>5<input type="text" data-day="jan-5"></td>
+        <td>6<input type="text" data-day="jan-6"></td>
+        <td>7<input type="text" data-day="jan-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="jan-8"></td>
+        <td>9<input type="text" data-day="jan-9"></td>
+        <td>10<input type="text" data-day="jan-10"></td>
+        <td>11<input type="text" data-day="jan-11"></td>
+        <td>12<input type="text" data-day="jan-12"></td>
+        <td>13<input type="text" data-day="jan-13"></td>
+        <td>14<input type="text" data-day="jan-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="jan-15"></td>
+        <td>16<input type="text" data-day="jan-16"></td>
+        <td>17<input type="text" data-day="jan-17"></td>
+        <td>18<input type="text" data-day="jan-18"></td>
+        <td>19<input type="text" data-day="jan-19"></td>
+        <td>20<input type="text" data-day="jan-20"></td>
+        <td>21<input type="text" data-day="jan-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="jan-22"></td>
+        <td>23<input type="text" data-day="jan-23"></td>
+        <td>24<input type="text" data-day="jan-24"></td>
+        <td>25<input type="text" data-day="jan-25"></td>
+        <td>26<input type="text" data-day="jan-26"></td>
+        <td>27<input type="text" data-day="jan-27"></td>
+        <td>28<input type="text" data-day="jan-28"></td>
+      </tr>
+      <tr>
+        <td>29<input type="text" data-day="jan-29"></td>
+        <td>30<input type="text" data-day="jan-30"></td>
+        <td>31<input type="text" data-day="jan-31"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h1>Oktober</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="feb-1"></td>
+        <td>2<input type="text" data-day="feb-2"></td>
+        <td>3<input type="text" data-day="feb-3"></td>
+        <td>4<input type="text" data-day="feb-4"></td>
+        <td>5<input type="text" data-day="feb-5"></td>
+        <td>6<input type="text" data-day="feb-6"></td>
+        <td>7<input type="text" data-day="feb-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="feb-8"></td>
+        <td>9<input type="text" data-day="feb-9"></td>
+        <td>10<input type="text" data-day="feb-10"></td>
+        <td>11<input type="text" data-day="feb-11"></td>
+        <td>12<input type="text" data-day="feb-12"></td>
+        <td>13<input type="text" data-day="feb-13"></td>
+        <td>14<input type="text" data-day="feb-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="feb-15"></td>
+        <td>16<input type="text" data-day="feb-16"></td>
+        <td>17<input type="text" data-day="feb-17"></td>
+        <td>18<input type="text" data-day="feb-18"></td>
+        <td>19<input type="text" data-day="feb-19"></td>
+        <td>20<input type="text" data-day="feb-20"></td>
+        <td>21<input type="text" data-day="feb-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="feb-22"></td>
+        <td>23<input type="text" data-day="feb-23"></td>
+        <td>24<input type="text" data-day="feb-24"></td>
+        <td>25<input type="text" data-day="feb-25"></td>
+        <td>26<input type="text" data-day="feb-26"></td>
+        <td>27<input type="text" data-day="feb-27"></td>
+        <td>28<input type="text" data-day="feb-28"></td>
+      </tr>
+<tr><td>29<input type="text" data-day="feb-26"></td>
+        <td>30<input type="text" data-day="feb-27"></td>
+        <td>31<input type="text" data-day="feb-28"></td></tr>
+    </table>
+
+<h1>November</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="jan-1"></td>
+        <td>2<input type="text" data-day="jan-2"></td>
+        <td>3<input type="text" data-day="jan-3"></td>
+        <td>4<input type="text" data-day="jan-4"></td>
+        <td>5<input type="text" data-day="jan-5"></td>
+        <td>6<input type="text" data-day="jan-6"></td>
+        <td>7<input type="text" data-day="jan-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="jan-8"></td>
+        <td>9<input type="text" data-day="jan-9"></td>
+        <td>10<input type="text" data-day="jan-10"></td>
+        <td>11<input type="text" data-day="jan-11"></td>
+        <td>12<input type="text" data-day="jan-12"></td>
+        <td>13<input type="text" data-day="jan-13"></td>
+        <td>14<input type="text" data-day="jan-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="jan-15"></td>
+        <td>16<input type="text" data-day="jan-16"></td>
+        <td>17<input type="text" data-day="jan-17"></td>
+        <td>18<input type="text" data-day="jan-18"></td>
+        <td>19<input type="text" data-day="jan-19"></td>
+        <td>20<input type="text" data-day="jan-20"></td>
+        <td>21<input type="text" data-day="jan-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="jan-22"></td>
+        <td>23<input type="text" data-day="jan-23"></td>
+        <td>24<input type="text" data-day="jan-24"></td>
+        <td>25<input type="text" data-day="jan-25"></td>
+        <td>26<input type="text" data-day="jan-26"></td>
+        <td>27<input type="text" data-day="jan-27"></td>
+        <td>28<input type="text" data-day="jan-28"></td>
+      </tr>
+      <tr>
+        <td>29<input type="text" data-day="jan-29"></td>
+        <td>30<input type="text" data-day="jan-30"></td>
+        <td>31<input type="text" data-day="jan-31"></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h1>Dezember</h1>
+    <table>
+      <tr>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td>1<input type="text" data-day="feb-1"></td>
+        <td>2<input type="text" data-day="feb-2"></td>
+        <td>3<input type="text" data-day="feb-3"></td>
+        <td>4<input type="text" data-day="feb-4"></td>
+        <td>5<input type="text" data-day="feb-5"></td>
+        <td>6<input type="text" data-day="feb-6"></td>
+        <td>7<input type="text" data-day="feb-7"></td>
+      </tr>
+      <tr>
+        <td>8<input type="text" data-day="feb-8"></td>
+        <td>9<input type="text" data-day="feb-9"></td>
+        <td>10<input type="text" data-day="feb-10"></td>
+        <td>11<input type="text" data-day="feb-11"></td>
+        <td>12<input type="text" data-day="feb-12"></td>
+        <td>13<input type="text" data-day="feb-13"></td>
+        <td>14<input type="text" data-day="feb-14"></td>
+      </tr>
+      <tr>
+        <td>15<input type="text" data-day="feb-15"></td>
+        <td>16<input type="text" data-day="feb-16"></td>
+        <td>17<input type="text" data-day="feb-17"></td>
+        <td>18<input type="text" data-day="feb-18"></td>
+        <td>19<input type="text" data-day="feb-19"></td>
+        <td>20<input type="text" data-day="feb-20"></td>
+        <td>21<input type="text" data-day="feb-21"></td>
+      </tr>
+      <tr>
+        <td>22<input type="text" data-day="feb-22"></td>
+        <td>23<input type="text" data-day="feb-23"></td>
+        <td>24<input type="text" data-day="feb-24"></td>
+        <td>25<input type="text" data-day="feb-25"></td>
+        <td>26<input type="text" data-day="feb-26"></td>
+        <td>27<input type="text" data-day="feb-27"></td>
+        <td>28<input type="text" data-day="feb-28"></td>
+      </tr>
+<tr><td>29<input type="text" data-day="feb-26"></td>
+        <td>30<input type="text" data-day="feb-27"></td>
+        <td>31<input type="text" data-day="feb-28"></td></tr>
+    </table>
+
+    <script>
+      // Alle Kalender-Eingabefelder auswählen
+      const kalenderFelder = document.querySelectorAll("input[data-day]");
+
+      kalenderFelder.forEach(function(feld) {
+        const schluessel = "kalender-" + feld.getAttribute("data-day");
+
+        // Gespeicherten Eintrag beim Laden wiederherstellen
+        const gespeichert = localStorage.getItem(schluessel);
+        if (gespeichert) {
+          feld.value = gespeichert;
+        }
+
+        // Jede Änderung sofort speichern
+        feld.addEventListener("input", function() {
+          localStorage.setItem(schluessel, feld.value);
+        });
+      });
+    </script>
+  </body>
+</html>
+

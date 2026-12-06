@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <title>Life Organizer</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-image: url("images.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        color: #66424d;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Life Organizer</h1>
+    <h2>Willkommen</h2>
+    <h3>Tagesüberblick</h3>
+    <p>Hier kannst du deinen Tag organisieren</p>
+    <br>
+    <hr>
+
+    <nav>
+      <p><a href="Javastartseite.html">Home</a></p>
+      <p><a href="Javakalender.html">Kalender</a></p>
+      <p><a href="Javatodo.html">To-Do</a></p>
+      <p><a href="Javahabits.html">Habits</a></p>
+      <p><a href="Javanotitzen.html">Notizen</a></p>
+      <p><a href="Javaschule.html">Schule</a></p>
+    </nav>
+    <br>
+    <hr>
+
+    <div>
+      <h2>Tägliche Aufgaben</h2>
+      <p><input type="text" id="aufgabenInput" placeholder="Aufgaben eingeben..."></p>
+    </div>
+
+    <div>
+      <h2>Events</h2>
+      <p><input type="text" id="eventsInput" placeholder="Events eingeben..."></p>
+    </div>
+
+    <div>
+      <h2>Täglicher Fortschritt</h2>
+      <p><input type="text" id="fortschrittInput" placeholder="Fortschritt eingeben..."></p>
+    </div>
+
+    <button onclick="allesLoeschen()">Alle Eingaben löschen</button>
+
+    <script>
+      const felder = ["aufgabenInput", "eventsInput", "fortschrittInput"];
+
+      felder.forEach(function(id) {
+        const feld = document.getElementById(id);
+
+        // Gespeicherten Text beim Laden der Seite wiederherstellen
+        const gespeicherterWert = localStorage.getItem(id);
+        if (gespeicherterWert) {
+          feld.value = gespeicherterWert;
+        }
+
+        // Jede Änderung sofort im Browser speichern
+        feld.addEventListener("input", function() {
+          localStorage.setItem(id, feld.value);
+        });
+      });
+
+      // Funktion für den Löschen-Button
+      function allesLoeschen() {
+        felder.forEach(function(id) {
+          localStorage.removeItem(id);
+          document.getElementById(id).value = "";
+        });
+      }
+    </script>
+  </body>
+</html>
+

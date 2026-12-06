@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <title>Life Organizer - Habits</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-image: url("habits.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        color: #fc0fc0;
+        font-weight: bold;
+        font-family: sans-serif;
+        padding: 20px;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.85);
+      }
+
+      th, td {
+        padding: 8px 12px;
+        border-right: 2px solid #ccc;
+        border-bottom: 1px solid #ccc;
+        text-align: center;
+      }
+
+      th:first-child, td:first-child {
+        text-align: left;
+      }
+
+      th:last-child, td:last-child {
+        border-right: none;
+      }
+
+      button {
+        margin-top: 15px;
+        padding: 8px 14px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <p><a href="Javastartseite.html">Home</a></p>
+    </nav>
+    <hr>
+
+    <h1>Habit Tracker</h1>
+
+    <table id="habitTable">
+      <tr>
+        <th>Habits</th>
+        <th>Montag</th>
+        <th>Dienstag</th>
+        <th>Mittwoch</th>
+        <th>Donnerstag</th>
+        <th>Freitag</th>
+        <th>Samstag</th>
+        <th>Sonntag</th>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 1..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 2..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 3..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 4..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 5..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 6..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 7..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 8..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 9..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 10..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 11..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Habit 12..."></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="checkbox"></td>
+      </tr>
+    </table>
+
+    <button onclick="wocheZuruecksetzen()">Häkchen für neue Woche zurücksetzen</button>
+
+    <script>
+      // Textfelder speichern und laden
+      const textFelder = document.querySelectorAll('#habitTable input[type="text"]');
+      textFelder.forEach(function(feld, index) {
+        const key = "habit-text-" + index;
+        const gespeichert = localStorage.getItem(key);
+        if (gespeichert) {
+          feld.value = gespeichert;
+        }
+        feld.addEventListener("input", function() {
+          localStorage.setItem(key, feld.value);
+        });
+      });
+
+      // Checkboxen speichern und laden
+      const checkboxen = document.querySelectorAll('#habitTable input[type="checkbox"]');
+      checkboxen.forEach(function(box, index) {
+        const key = "habit-check-" + index;
+        const gespeichert = localStorage.getItem(key);
+        if (gespeichert === "true") {
+          box.checked = true;
+        }
+        box.addEventListener("change", function() {
+          localStorage.setItem(key, box.checked);
+        });
+      });
+
+      // Nur die Häkchen für die neue Woche leeren (Habits bleiben stehen)
+      function wocheZuruecksetzen() {
+        checkboxen.forEach(function(box, index) {
+          box.checked = false;
+          localStorage.removeItem("habit-check-" + index);
+        });
+      }
+    </script>
+  </body>
+</html>
+
